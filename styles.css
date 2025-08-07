@@ -1,0 +1,99 @@
+body{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    background: linear-gradient(to right, #239BA7, #7ADAA5);
+}
+.container{
+    display:flex;
+    margin:auto;
+    flex-direction: column;
+    align-items: center;
+}
+
+button{
+    background-color: skyblue;
+    padding: 1rem;
+}
+#coin{
+    position: relative;
+    width: 15rem;
+    height: 15rem;
+    margin: 2rem 0rem;
+    transform-style: preserve-3d;
+}
+
+#coin div{
+    height: 100%;
+    width: 100%;
+    border: 2px solid black;
+    border-radius: 50%;
+    backface-visibility: hidden;
+    -webkit-backface-visibility: hidden;
+    background-size: contain;
+    position: absolute;
+    -webkit-border-radius: 50%;
+    -moz-border-radius: 50%;
+    -ms-border-radius: 50%;
+    -o-border-radius: 50%;
+    
+}
+
+.headsClass{
+    background-image: url(https://cdn.pixabay.com/photo/2019/04/15/20/42/bitcoin-4130299_1280.png);
+
+}
+
+.animate-heads{
+    animation: flipheads 3s;
+    -webkit-animation: flipheads 3s;
+
+    animation-fill-mode: forwards;
+}
+
+@keyframes flipheads {
+    from{
+        transform: rotateY(0deg);
+        -webkit-transform: rotateY(0deg);
+        -moz-transform: rotateY(0deg);
+        -ms-transform: rotateY(0deg);
+        -o-transform: rotateY(0deg);
+}
+    to{
+        transform: rotateY(1800deg);
+        -webkit-transform: rotateY(1800deg);
+        -moz-transform: rotateY(1800deg);
+        -ms-transform: rotateY(1800deg);
+        -o-transform: rotateY(1800deg);
+}
+}
+.tailsClass{
+    background-image:url(https://cdn.pixabay.com/photo/2016/03/31/15/03/phoenix-1292958_640.png);
+    
+    transform: rotateY(-180deg);
+}
+
+
+.animate-tails{
+    animation: fliptails 3s;
+    -webkit-animation: fliptails 3s;
+    animation-fill-mode: forwards;
+}
+
+@keyframes fliptails {
+    from{
+        transform: rotateY(0deg);
+        -webkit-transform: rotateY(0deg);
+        -moz-transform: rotateY(0deg);
+        -ms-transform: rotateY(0deg);
+        -o-transform: rotateY(0deg);
+}
+    to{
+        transform: rotateY(1620deg);
+        -webkit-transform: rotateY(1620deg);
+        -moz-transform: rotateY(1620deg);
+        -ms-transform: rotateY(1620deg);
+        -o-transform: rotateY(1620deg);
+}
+}
